@@ -1,0 +1,132 @@
+.about {
+  padding: 100px 0;
+  background-color: white;
+}
+
+.about-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about-description {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 40px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background-color: #f8fafc;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #3b82f6;
+  margin-bottom: 10px;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.skills-card {
+  background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+  padding: 40px;
+  border-radius: 16px;
+  border: 1px solid #bae6fd;
+}
+
+.skills-card h3 {
+  color: #0c4a6e;
+  margin-bottom: 30px;
+}
+
+.skills-list {
+  list-style: none;
+}
+
+.skill-item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.skill-bullet {
+  width: 10px;
+  height: 10px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+  margin-top: 8px;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.cta-link {
+  display: inline-flex;
+  align-items: center;
+  color: #3b82f6;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 30px;
+  font-size: 1.1rem;
+}
+
+.cta-link:hover {
+  text-decoration: underline;
+}
+
+.cta-link svg {
+  margin-left: 10px;
+  transition: transform 0.3s;
+}
+
+.cta-link:hover svg {
+  transform: translateX(5px);
+}
+
+@media (max-width: 1024px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .skill-item {
+    font-size: 1rem;
+  }
+}

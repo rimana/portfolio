@@ -1,0 +1,90 @@
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- À propos -->
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <div style="width: 40px; height: 40px; background: linear-gradient(135deg, #3b82f6, #1d4ed8); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold;">
+            {{ name.charAt(0) }}
+          </div>
+          <span>{{ name }}</span>
+        </a>
+        <p class="footer-description">
+          Élève Ingénieure en Informatique à la recherche d'un stage PFE, spécialisée dans le développement web full-stack 
+avec Angular, Spring Boot et Django. Motivée par les défis techniques et l'innovation.
+        </p>
+        <div class="social-links">
+          @for (social of socialLinks; track social.label) {
+            <a [href]="social.href" class="social-link" target="_blank">
+              {{ social.label.charAt(0) }}
+            </a>
+          }
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="footer-section">
+        <h3>Navigation</h3>
+        <ul class="footer-links">
+          @for (link of quickLinks; track link.label) {
+            <li>
+              <a [href]="link.href">{{ link.label }}</a>
+            </li>
+          }
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-section">
+        <h3>Contactez-moi</h3>
+        <ul class="contact-info">
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+              <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+            </svg>
+            <div>
+              <span class="contact-label">Email</span>
+              <a [href]="'mailto:' + contact.email" class="contact-value">{{ contact.email }}</a>
+            </div>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+            </svg>
+            <div>
+              <span class="contact-label">Téléphone</span>
+              <a [href]="'tel:' + contact.phone" class="contact-value">{{ contact.phone }}</a>
+            </div>
+          </li>
+          <li>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            <div>
+              <span class="contact-label">Localisation</span>
+              <span class="contact-value">Maroc</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© {{ currentYear }} {{ name }}. Tous droits réservés.</p>
+      
+      <div class="tech-stack">
+        <span>Construit avec</span>
+        <span class="heart">❤️</span>
+        <span>en utilisant Angular et CSS moderne</span>
+      </div>
+      
+      <div class="legal-links">
+        <a href="#">Politique de confidentialité</a>
+        <a href="#">Conditions d'utilisation</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Plan du site</a>
+      </div>
+    </div>
+  </div>
+</footer>

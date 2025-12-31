@@ -1,0 +1,38 @@
+<section id="skills" class="skills">
+  <div class="container">
+    <div class="skills-header">
+      <h2 class="section-title">Compétences techniques</h2>
+      <p class="section-subtitle">Compétences que je maîtrise</p>
+    </div>
+
+    <div class="skills-grid">
+      @for (skill of skills(); track skill.name) {
+        <div class="skill-card">
+          <span class="skill-icon">{{ skill.icon }}</span>
+          <div class="skill-name">{{ skill.name }}</div>
+          <div class="skill-level">
+            @for (i of [1,2,3,4,5]; track i) {
+              <div class="level-dot" [class.active]="i <= skill.level"></div>
+            }
+          </div>
+          <div class="skill-category">{{ skill.category }}</div>
+        </div>
+      }
+    </div>
+
+    <div class="categories-grid">
+      <div class="category-card frontend">
+        <div class="category-title">Frontend</div>
+        <div class="category-techs">Angular, React, Vue.js, TypeScript</div>
+      </div>
+      <div class="category-card backend">
+        <div class="category-title">Backend</div>
+        <div class="category-techs">Node.js, Express, Python, APIs REST</div>
+      </div>
+      <div class="category-card tools">
+        <div class="category-title">Outils</div>
+        <div class="category-techs">Git, Docker, AWS, CI/CD, Figma</div>
+      </div>
+    </div>
+  </div>
+</section>

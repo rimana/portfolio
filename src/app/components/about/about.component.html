@@ -1,0 +1,61 @@
+<section id="about" class="about">
+  <div class="container">
+    <h2 class="about-title">À propos de moi</h2>
+    
+    <div class="about-content">
+      <!-- Colonne gauche -->
+      <div>
+        <p class="about-description">
+          {{ description }}
+        </p>
+        
+        <div class="stats-grid">
+          @for (stat of stats; track stat.label) {
+            <div class="stat-card">
+              <div class="stat-value">{{ stat.value }}</div>
+              <div class="stat-label">{{ stat.label }}</div>
+            </div>
+          }
+        </div>
+      </div>
+      
+      <!-- Colonne droite -->
+      <div class="skills-card">
+        <h3>Ce que je fais</h3>
+        <ul class="skills-list">
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>Développement d'applications web avec Angular</span>
+          </li>
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>UI/UX Design avec Figma et design systems</span>
+          </li>
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>Optimisation des performances et SEO</span>
+          </li>
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>Développement responsive et cross-browser</span>
+          </li>
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>Intégration d'APIs REST et GraphQL</span>
+          </li>
+          <li class="skill-item">
+            <div class="skill-bullet"></div>
+            <span>Tests unitaires et d'intégration</span>
+          </li>
+        </ul>
+        
+        <a href="#contact" class="cta-link">
+          Discutons de votre projet
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+<header class="header">
+  <div class="container header-container">
+    <!-- Logo -->
+    <a href="#home" class="logo">
+      <div class="logo-badge">R</div>
+      <span>Rim Nabile</span>
+    </a>
+
+    <!-- Menu Desktop -->
+    <nav class="nav-desktop">
+      <a href="#home" class="nav-link">Accueil</a>
+      <a href="#about" class="nav-link">À propos</a>
+    
+      <a href="#projects" class="nav-link">Projets</a>
+      <a href="#skills" class="nav-link">Compétences</a>
+      <a href="#achievements" class="nav-link">Réalisations</a>
+      <a href="/assets/rim-nabile.pdf" target="_blank" class="cv-button">
+        Voir mon CV
+      </a>
+    </nav>
+
+    <!-- Bouton Mobile -->
+    <button class="menu-toggle" (click)="menuOpen.set(!menuOpen())">
+      {{ menuOpen() ? '✕' : '☰' }}
+    </button>
+  </div>
+
+  <!-- Menu Mobile -->
+  <div class="container">
+    <nav class="nav-mobile" [class.show]="menuOpen()">
+      <a href="#home" class="nav-link" (click)="menuOpen.set(false)">Accueil</a>
+      <a href="#about" class="nav-link" (click)="menuOpen.set(false)">À propos</a>
+      <a href="#projects" class="nav-link" (click)="menuOpen.set(false)">Projets</a>
+      <a href="#skills" class="nav-link" (click)="menuOpen.set(false)">Compétences</a>
+      <a href="#achievements" class="nav-link" (click)="menuOpen.set(false)">Réalisations</a>
+      <a href="/assets/rim-nabile.pdf" target="_blank" class="nav-link" 
+         (click)="menuOpen.set(false)">
+        Voir mon CV
+      </a>
+    </nav>
+  </div>
+</header>

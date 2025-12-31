@@ -1,0 +1,135 @@
+.skills {
+  padding: 100px 0;
+  background-color: white;
+}
+
+.skills-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.skill-card {
+  background-color: #f8fafc;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s;
+}
+
+.skill-card:hover {
+  background-color: #eff6ff;
+  border-color: #3b82f6;
+  transform: translateY(-5px);
+}
+
+.skill-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+.skill-name {
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.skill-level {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.level-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #d1d5db;
+}
+
+.level-dot.active {
+  background-color: #3b82f6;
+}
+
+.skill-category {
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.category-card {
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: all 0.3s;
+}
+
+.category-card:hover {
+  border-color: #3b82f6;
+  background-color: #f8fafc;
+}
+
+.category-card.frontend {
+  border-color: #3b82f6;
+}
+
+.category-card.backend {
+  border-color: #10b981;
+}
+
+.category-card.tools {
+  border-color: #8b5cf6;
+}
+
+.category-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.category-card.frontend .category-title {
+  color: #3b82f6;
+}
+
+.category-card.backend .category-title {
+  color: #10b981;
+}
+
+.category-card.tools .category-title {
+  color: #8b5cf6;
+}
+
+.category-techs {
+  color: #6b7280;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+  }
+  
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+}

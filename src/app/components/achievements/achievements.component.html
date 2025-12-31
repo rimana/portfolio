@@ -1,0 +1,30 @@
+<section id="achievements" class="achievements">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">{{ title }}</h2>
+      <p class="section-subtitle">{{ subtitle }}</p>
+    </div>
+
+    <div class="achievements-grid">
+      @for (exp of experiences; track exp.title) {
+        <div class="achievement-card">
+          <div class="card-header">
+            <span class="achievement-period">{{ exp.period }}</span>
+            <div class="achievement-icon" 
+                 [class]="exp.type === 'professionnel' ? 'icon-pro' : 'icon-cert'">
+              {{ exp.type === 'professionnel' ? '💼' : '📜' }}
+            </div>
+          </div>
+          <h3 class="achievement-title">{{ exp.title }}</h3>
+          <p class="achievement-description">{{ exp.description }}</p>
+          
+          <div class="achievement-tech">
+            @for (tech of exp.technologies; track tech) {
+              <span class="tech-tag">{{ tech }}</span>
+            }
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
